@@ -1,6 +1,6 @@
 ### Hi, I'm Nourhan 👋
 
-**Software engineer** with 6+ years building fast, accessible web products in React, Next.js, Vue.js and TypeScript, for e-commerce, CRM, ERP, government and healthcare.
+**Software engineer** with 7+ years building fast, accessible web products in React, Next.js, Vue.js and TypeScript, for e-commerce, CRM, ERP, government and healthcare.
 
 Today I also build the AI part: assistants that answer from real data, use real tools, and pass hundreds of tests in Arabic and English before they ship.
 
